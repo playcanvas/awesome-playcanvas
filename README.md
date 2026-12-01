@@ -241,7 +241,7 @@
 - [Crysta](https://crysta.ai/) - Turn your favorite moments into exquisite, full-color 3D keepsakes.
 - [CyArk](https://www.cyark.org/projects/civita-antigravity/overview) - Explore sites of historical significance in 3D.
 - [DiffStudio](https://diffstudio.co) - Create digital twins of e-commerce products.
-- [Echo-2 Viewer](https://spaitial.ai/gallery) - Explore splats created by the world models of SpAItial AI.
+- [Echo Viewer](https://spaitial.ai/gallery) - Explore splats created by the world models of SpAItial AI.
 - [Form Chasers](https://formchasers.com/) - A community site for sharing scans of vehicles.
 - [Grace Cathedral](https://vincentwoo.com/3d/grace_cathedral) - Explore the interior and exterior of the famous San Francisco landmark.
 - [GSplat Share](https://gsplat.org/) - Share your splats with optional time-limited and password-protected links.
