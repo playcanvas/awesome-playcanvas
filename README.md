@@ -261,6 +261,7 @@
 - [Real Horizons](https://realhorizons.ai/) - Transform video into 3D immersive tours.
 - [Reflct](https://www.reflct.app/) - Curate, manage and deploy 3DGS scenes online.
 - [ScanMeNow](https://www.scanmenow.es/en/galeria.html) - Portable human 3DGS capture platform.
+- [ShramkoGSFPV](https://gsfpv.flyreelstudio.eu/) - Open-source FPV drone simulator that flies a quadcopter through Gaussian splat scans in the browser.
 - [Skyfall-GS](https://skyfall-gs.jayinnn.dev/) - Converts satellite images to explorable 3D urban scenes using the SuperSplat Viewer.
 - [Solaya](https://solaya.ai/) - Generate high-fidelity 3D digital twins as the foundation for unlimited visual assets.
 - [Splat Labs](https://www.splatlabs.ai/) - Capture, host and share immersive Gaussian splat digital twins.
